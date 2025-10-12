@@ -1,6 +1,7 @@
 // app/products/page.js
 'use client';
 import { useState, useEffect, useMemo } from 'react';
+
 import Header from '../../components/Header/Header';
 import Footer from '../../components/Footer/Footer';
 import ProductCard from '../../components/ProductCard/ProductCard';
@@ -404,7 +405,7 @@ export default function Products() {
                   </div>
                   <h2 className="no-results-title">No Products Found</h2>
                   <p className="no-results-text">
-                    Try adjusting your filters or search terms to find what you're looking for.
+                    Try adjusting your filters or search terms to find what you&apos;re looking for.
                   </p>
                   <button className="load-more-btn" onClick={clearAllFilters}>
                     <i className="fas fa-refresh"></i>

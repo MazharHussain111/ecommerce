@@ -1,15 +1,61 @@
 // services/dataService.ts
 import { AppData, BannerData, Product, Service } from '../types';
 
-// Import the JSON data (you might need to configure your bundler for JSON imports)
+// Import the JSON data
 import appData from '../data/data.json';
+
+// Helper function to safely cast the JSON data
+const transformProductData = (data: any): AppData => {
+  return {
+    ...data,
+    products: {
+      ...data.products,
+      featured: data.products.featured.map((product: any) => ({
+        ...product,
+        specifications: product.specifications || {},
+        images: product.images || [product.image],
+        colors: product.colors || [],
+        sizes: product.sizes || [],
+        features: product.features || [],
+        tags: product.tags || []
+      })),
+      earbuds: data.products.earbuds.map((product: any) => ({
+        ...product,
+        specifications: product.specifications || {},
+        images: product.images || [product.image],
+        colors: product.colors || [],
+        sizes: product.sizes || [],
+        features: product.features || [],
+        tags: product.tags || []
+      })),
+      watches: data.products.watches.map((product: any) => ({
+        ...product,
+        specifications: product.specifications || {},
+        images: product.images || [product.image],
+        colors: product.colors || [],
+        sizes: product.sizes || [],
+        features: product.features || [],
+        tags: product.tags || []
+      })),
+      all: data.products.all.map((product: any) => ({
+        ...product,
+        specifications: product.specifications || {},
+        images: product.images || [product.image],
+        colors: product.colors || [],
+        sizes: product.sizes || [],
+        features: product.features || [],
+        tags: product.tags || []
+      }))
+    }
+  };
+};
 
 export class DataService {
   private static instance: DataService;
   private data: AppData;
 
   private constructor() {
-    this.data = appData as AppData;
+    this.data = transformProductData(appData);
   }
 
   public static getInstance(): DataService {

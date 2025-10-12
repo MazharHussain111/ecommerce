@@ -1,6 +1,8 @@
 // app/checkout/page.tsx
 'use client';
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
 import Header from '../../components/Header/Header';
 import Footer from '../../components/Footer/Footer';
 import './checkout.css';
@@ -190,10 +192,10 @@ export default function CheckoutPage() {
               <p className="empty-cart-text">
                 Please add some items to your cart before proceeding to checkout.
               </p>
-              <a href="/products" className="continue-shopping">
+              <Link href="/products" className="continue-shopping">
                 <i className="fas fa-arrow-left"></i>
                 Continue Shopping
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -373,10 +375,12 @@ export default function CheckoutPage() {
                 <div className="order-items">
                   {cartItems.map((item) => (
                     <div key={item.id} className="order-item">
-                      <img
+                      <Image
                         src={item.image}
                         alt={item.title}
                         className="order-item-image"
+                        width={60}
+                        height={60}
                       />
                       <div className="order-item-details">
                         <div className="order-item-title">{item.title}</div>
@@ -478,14 +482,14 @@ export default function CheckoutPage() {
             </div>
             
             <div className="modal-actions">
-              <a href="/products" className="btn-primary">
+              <Link href="/products" className="btn-primary">
                 <i className="fas fa-shopping-bag"></i>
                 Continue Shopping
-              </a>
-              <a href="/orders" className="btn-secondary">
+              </Link>
+              <Link href="/orders" className="btn-secondary">
                 <i className="fas fa-clipboard-list"></i>
                 View Orders
-              </a>
+              </Link>
             </div>
           </div>
         </div>

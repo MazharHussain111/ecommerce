@@ -1,12 +1,12 @@
-// app/products/[id]/page.tsx (updated)
+// app/products/[id]/page.tsx
 'use client';
 import { useState, useEffect } from 'react';
 import { useParams } from 'next/navigation';
+import Link from 'next/link';
+import Image from 'next/image';
 import Header from '../../../components/Header/Header';
 import Footer from '../../../components/Footer/Footer';
-import ProductCard from '../../../components/ProductCard/ProductCard';
 import { dataService } from '../../../app/services/dataService';
-import { Product } from '../../../app/types';
 import './ProductDetail.css';
 
 // Enhanced product data structure to match data.json
@@ -41,6 +41,18 @@ interface ProductDetail {
   sizes?: string[];
 }
 
+interface CartItem {
+  id: number;
+  title: string;
+  image: string;
+  currentPrice: string;
+  originalPrice: string;
+  quantity: number;
+  category: string;
+  color?: string;
+  size?: string;
+}
+
 export default function ProductDetail() {
   const params = useParams();
   const [selectedImage, setSelectedImage] = useState(0);
@@ -53,7 +65,6 @@ export default function ProductDetail() {
   const [zoomPosition, setZoomPosition] = useState({ x: 0, y: 0 });
   const [showZoom, setShowZoom] = useState(false);
   const [product, setProduct] = useState<ProductDetail | null>(null);
-  const [relatedProducts, setRelatedProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -103,12 +114,6 @@ export default function ProductDetail() {
           };
           
           setProduct(enhancedProduct);
-          
-          // Fetch related products from same category
-          const related = dataService.getProductsByCategory(productData.category)
-            .filter(p => p.id !== productId)
-            .slice(0, 3);
-          setRelatedProducts(related);
         }
       } catch (error) {
         console.error('Error loading product:', error);
@@ -127,12 +132,12 @@ export default function ProductDetail() {
     
     setIsAddingToCart(true);
     
-    const cartItem = {
+    const cartItem: CartItem = {
       id: product.id,
       title: product.title,
       image: product.images?.[0] || product.image,
       currentPrice: product.currentPrice,
-      originalPrice: product.originalPrice,
+      originalPrice: product.originalPrice || product.currentPrice,
       quantity: quantity,
       category: product.category,
       color: product.colors?.[selectedColor]?.name || 'Default',
@@ -140,13 +145,13 @@ export default function ProductDetail() {
     };
 
     const existingCart = JSON.parse(localStorage.getItem('shopnow-cart') || '[]');
-    const existingItemIndex = existingCart.findIndex((item: any) => 
+    const existingItemIndex = existingCart.findIndex((item: CartItem) => 
       item.id === cartItem.id && item.color === cartItem.color && item.size === cartItem.size
     );
 
     let updatedCart;
     if (existingItemIndex > -1) {
-      updatedCart = existingCart.map((item: any, index: number) =>
+      updatedCart = existingCart.map((item: CartItem, index: number) =>
         index === existingItemIndex 
           ? { ...item, quantity: item.quantity + cartItem.quantity }
           : item
@@ -206,12 +211,12 @@ export default function ProductDetail() {
               </div>
               <h2 className="empty-cart-title">Product Not Found</h2>
               <p className="empty-cart-text">
-                The product you're looking for doesn't exist.
+                The product you&apos;re looking for doesn&apos;t exist.
               </p>
-              <a href="/products" className="continue-shopping">
+              <Link href="/products" className="continue-shopping">
                 <i className="fas fa-arrow-left"></i>
                 Back to Products
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -249,11 +254,11 @@ export default function ProductDetail() {
         <div className="max-width-container">
           {/* Breadcrumb */}
           <nav className="breadcrumb">
-            <a href="/">Home</a>
+            <Link href="/">Home</Link>
             <i className="fas fa-chevron-right"></i>
-            <a href="/products">Products</a>
+            <Link href="/products">Products</Link>
             <i className="fas fa-chevron-right"></i>
-            <a href={`/products?category=${product.category.toLowerCase()}`}>{product.category}</a>
+            <Link href={`/products?category=${product.category.toLowerCase()}`}>{product.category}</Link>
             <i className="fas fa-chevron-right"></i>
             <span className="current">{product.title}</span>
           </nav>
@@ -268,10 +273,12 @@ export default function ProductDetail() {
                 onMouseLeave={() => setShowZoom(false)}
                 onMouseMove={handleImageHover}
               >
-                <img
+                <Image
                   src={product.images?.[selectedImage] || product.image}
                   alt={product.title}
                   className="main-image"
+                  width={500}
+                  height={500}
                 />
                 {showZoom && (
                   <div 
@@ -296,7 +303,7 @@ export default function ProductDetail() {
                     className={`thumbnail ${selectedImage === index ? 'active' : ''}`}
                     onClick={() => setSelectedImage(index)}
                   >
-                    <img src={image} alt={`${product.title} view ${index + 1}`} />
+                    <Image src={image} alt={`${product.title} view ${index + 1}`} width={80} height={80} />
                   </button>
                 ))}
               </div>
@@ -510,7 +517,7 @@ export default function ProductDetail() {
                   <p>{product.fullDescription || product.description}</p>
                   
                   <div className="feature-highlights">
-                    <h4>Why You'll Love It:</h4>
+                    <h4>Why You&apos;ll Love It:</h4>
                     <div className="highlights-grid">
                       <div className="highlight-item">
                         <i className="fas fa-award"></i>
@@ -547,11 +554,8 @@ export default function ProductDetail() {
                 </div>
               )}
 
-           
             </div>
           </div>
-
-     
         </div>
       </main>
 

@@ -1,17 +1,17 @@
 // app/page.tsx
+import Link from 'next/link';
 import Header from '../components/Header/Header';
 import Banner from '../components/Banner/Banner';
 import Footer from '../components/Footer/Footer';
 import ProductCard from '../components/ProductCard/ProductCard';
 import { dataService } from './services/dataService';
-import { Product, Service } from './types';
+import { Product } from './types';
 
 export default function Home() {
   // Fetch data from data service
   const featuredProducts = dataService.getFeaturedProducts();
   const earbudsProducts = dataService.getEarbudsProducts();
   const watchesProducts = dataService.getWatchesProducts();
-  const services = dataService.getServices();
   const handpickedProducts = featuredProducts.slice(0, 3);
 
   return (
@@ -36,10 +36,10 @@ export default function Home() {
           </div>
 
           <div className="handpicked-center">
-            <a href="/products" className="handpicked-button">
+            <Link href="/products" className="handpicked-button">
               <span>Show All Products</span>
               <i className="fas fa-arrow-right"></i>
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -61,10 +61,10 @@ export default function Home() {
           </div>
 
           <div className="category-center">
-            <a href="/products?category=earbuds" className="category-button">
+            <Link href="/products?category=earbuds" className="category-button">
               <span>View All Earbuds</span>
               <i className="fas fa-arrow-right"></i>
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -86,15 +86,13 @@ export default function Home() {
           </div>
 
           <div className="category-center">
-            <a href="/products?category=watches" className="category-button">
+            <Link href="/products?category=watches" className="category-button">
               <span>View All Watches</span>
               <i className="fas fa-arrow-right"></i>
-            </a>
+            </Link>
           </div>
         </div>
       </section>
-
-
 
       <Footer />
     </div>

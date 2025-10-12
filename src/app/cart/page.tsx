@@ -1,6 +1,8 @@
 // app/cart/page.tsx
 'use client';
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
 import Header from '../../components/Header/Header';
 import Footer from '../../components/Footer/Footer';
 import './Cart.css';
@@ -114,12 +116,12 @@ export default function CartPage() {
               </div>
               <h2 className="empty-cart-title">Your cart is empty</h2>
               <p className="empty-cart-text">
-                Looks like you haven't added any items to your cart yet.
+                Looks like you haven&apos;t added any items to your cart yet.
               </p>
-              <a href="/products" className="continue-shopping">
+              <Link href="/products" className="continue-shopping">
                 <i className="fas fa-arrow-left"></i>
                 Continue Shopping
-              </a>
+              </Link>
             </div>
           ) : (
             <div className="cart-content">
@@ -131,10 +133,12 @@ export default function CartPage() {
                 
                 {cartItems.map((item) => (
                   <div key={item.id} className="cart-item">
-                    <img
+                    <Image
                       src={item.image}
                       alt={item.title}
                       className="cart-item-image"
+                      width={100}
+                      height={100}
                     />
                     
                     <div className="cart-item-details">
@@ -180,10 +184,10 @@ export default function CartPage() {
                 ))}
                 
                 <div className="mt-6 text-center">
-                  <a href="/products" className="continue-shopping">
+                  <Link href="/products" className="continue-shopping">
                     <i className="fas fa-arrow-left"></i>
                     Continue Shopping
-                  </a>
+                  </Link>
                 </div>
               </div>
 
@@ -221,13 +225,13 @@ export default function CartPage() {
                   </div>
                 </div>
                 
-                <a 
+                <Link 
                   href="/checkout" 
                   className="checkout-btn"
                 >
                   <i className="fas fa-lock"></i>
                   Proceed to Checkout
-                </a>
+                </Link>
                 
                 <p className="text-center text-sm text-gray-600 mt-4">
                   <i className="fas fa-truck mr-2"></i>
