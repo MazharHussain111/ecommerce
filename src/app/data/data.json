@@ -1,0 +1,791 @@
+{
+  "bannerData": [
+    {
+      "id": 1,
+      "badgeIcon": "fas fa-bolt",
+      "badgeText": "Limited Time Offer",
+      "title": "Summer Sale Extravaganza",
+      "description": "Discover amazing deals on electronics, fashion, home appliances and more. Limited time offer with free shipping across Pakistan.",
+      "buttonText": "Shop Now",
+      "image": "/images/bg1.png"
+    },
+    {
+      "id": 2,
+      "badgeIcon": "fas fa-fire",
+      "badgeText": "Flash Sale",
+      "title": "Tech Innovation Week",
+      "description": "Get the latest gadgets and tech accessories at unbeatable prices. Smartphones, laptops, and more with exclusive discounts.",
+      "buttonText": "Explore Tech",
+      "image": "/images/bg1.png"
+    },
+    {
+      "id": 3,
+      "badgeIcon": "fas fa-crown",
+      "badgeText": "Premium Collection",
+      "title": "Fashion Forward",
+      "description": "Elevate your style with our premium fashion collection. From casual wear to formal attire, find your perfect look.",
+      "buttonText": "Shop Fashion",
+      "image": "/images/bg1.png"
+    }
+  ],
+  "products": {
+    "featured": [
+      {
+        "id": 1,
+        "badge": { "type": "new", "text": "NEW" },
+        "image": "/images/headphone1.jpg",
+        "images": [
+          "/images/headphone1.jpg",
+          "/images/headphone2.jpg",
+          "/images/headphone1.jpg",
+          "/images/headphone1.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Premium Wireless Headphones",
+        "description": "High-quality sound with noise cancellation and 30-hour battery life.",
+        "fullDescription": "Experience crystal-clear sound with our premium wireless headphones. Featuring advanced noise cancellation technology, 30-hour battery life, and superior comfort for extended listening sessions. Perfect for music lovers, gamers, and professionals who demand the best audio experience.",
+        "brand": "AudioMaster",
+        "rating": 4.5,
+        "reviewCount": 128,
+        "currentPrice": "₨ 12,999",
+        "originalPrice": "₨ 15,999",
+        "discount": "19%",
+        "inStock": true,
+        "stockCount": 25,
+        "sku": "AU",
+        "tags": ["Wireless", "Noise Cancelling", "Bluetooth", "Premium"],
+        "features": [
+          "Active Noise Cancellation",
+          "30-hour Battery Life",
+          "Quick Charge (5 min = 3 hours)",
+          "Multi-device Pairing",
+          "Voice Assistant Support",
+          "Foldable Design"
+        ],
+        "specifications": {
+          "Connectivity": "Bluetooth 5.2",
+          "Battery Life": "30 hours",
+          "Charging Time": "2 hours",
+          "Weight": "265g",
+          "Driver Size": "40mm",
+          "Frequency Response": "20Hz - 20kHz",
+          "Water Resistance": "IPX4"
+        },
+        "colors": [
+          { "name": "Matte Black", "value": "#2C2C2C" },
+          { "name": "Silver", "value": "#C0C0C0" },
+          { "name": "Space Gray", "value": "#717378" }
+        ],
+        "sizes": ["Standard", "XL"]
+      },
+      {
+        "id": 2,
+        "badge": { "type": "sale", "text": "SALE" },
+        "image": "/images/products/smart-watch.jpg",
+        "images": [
+          "/images/products/smart-watch/watch-1.jpg",
+          "/images/products/smart-watch/watch-2.jpg",
+          "/images/products/smart-watch/watch-3.jpg",
+          "/images/products/smart-watch/watch-4.jpg"
+        ],
+        "category": "Wearables",
+        "title": "Smart Fitness Watch",
+        "description": "Track your health with heart rate monitor and GPS tracking.",
+        "fullDescription": "Stay on top of your fitness goals with our advanced smart fitness watch. Monitor heart rate, track workouts, receive notifications, and enjoy long battery life with premium build quality.",
+        "brand": "FitTech",
+        "rating": 4.0,
+        "reviewCount": 89,
+        "currentPrice": "₨ 8,499",
+        "originalPrice": "₨ 10,999",
+        "discount": "23%",
+        "inStock": true,
+        "stockCount": 18,
+        "sku": "FT-WT-2024",
+        "tags": ["Fitness", "Smart Watch", "Health", "GPS"],
+        "features": [
+          "Heart Rate Monitor",
+          "GPS Tracking",
+          "Sleep Tracking",
+          "Water Resistant",
+          "Smart Notifications",
+          "7-day Battery Life"
+        ],
+        "specifications": {
+          "Display": "1.3\" AMOLED",
+          "Battery": "7 days",
+          "Water Resistance": "5 ATM",
+          "Connectivity": "Bluetooth 5.0",
+          "Sensors": "Heart Rate, GPS, Accelerometer"
+        },
+        "colors": [
+          { "name": "Midnight Black", "value": "#000000" },
+          { "name": "Rose Gold", "value": "#B76E79" },
+          { "name": "Deep Blue", "value": "#000080" }
+        ],
+        "sizes": ["Small", "Medium", "Large"]
+      },
+      {
+        "id": 3,
+        "badge": { "type": "hot", "text": "HOT" },
+        "image": "/images/products/bluetooth-speaker.jpg",
+        "images": [
+          "/images/products/speaker/speaker-1.jpg",
+          "/images/products/speaker/speaker-2.jpg",
+          "/images/products/speaker/speaker-3.jpg",
+          "/images/products/speaker/speaker-4.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Bluetooth Speaker Pro",
+        "description": "360° surround sound with waterproof design and 20W output.",
+        "fullDescription": "Immerse yourself in rich, powerful sound with our Bluetooth Speaker Pro. Featuring 360° surround sound, waterproof design, and impressive 20W output for the ultimate audio experience anywhere.",
+        "brand": "SoundMax",
+        "rating": 4.8,
+        "reviewCount": 256,
+        "currentPrice": "₨ 6,999",
+        "originalPrice": "₨ 8,499",
+        "discount": "18%",
+        "inStock": true,
+        "stockCount": 32,
+        "sku": "SM-SP-2024",
+        "tags": ["Bluetooth", "Waterproof", "Portable", "High Power"],
+        "features": [
+          "360° Surround Sound",
+          "IP67 Waterproof",
+          "20W Output Power",
+          "12-hour Battery",
+          "PartySync Technology",
+          "Built-in Microphone"
+        ],
+        "specifications": {
+          "Output Power": "20W",
+          "Battery Life": "12 hours",
+          "Waterproof": "IP67",
+          "Connectivity": "Bluetooth 5.0",
+          "Weight": "650g"
+        },
+        "colors": [
+          { "name": "Red", "value": "#FF0000" },
+          { "name": "Blue", "value": "#0000FF" },
+          { "name": "Black", "value": "#000000" }
+        ],
+        "sizes": ["Standard"]
+      }
+    ],
+    "earbuds": [
+      {
+        "id": 4,
+        "badge": { "type": "new", "text": "NEW" },
+        "image": "/images/products/wireless-earbuds.jpg",
+        "images": [
+          "/images/products/earbuds/earbuds-1.jpg",
+          "/images/products/earbuds/earbuds-2.jpg",
+          "/images/products/earbuds/earbuds-3.jpg",
+          "/images/products/earbuds/earbuds-4.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Wireless Earbuds Pro",
+        "description": "True wireless earbuds with charging case and 24hr battery.",
+        "fullDescription": "Experience true wireless freedom with our Pro Earbuds. Featuring advanced sound technology, noise cancellation, and 24-hour total battery life with charging case.",
+        "brand": "SoundPro",
+        "rating": 4.6,
+        "reviewCount": 342,
+        "currentPrice": "₨ 7,999",
+        "originalPrice": "₨ 9,999",
+        "discount": "20%",
+        "inStock": true,
+        "stockCount": 45,
+        "sku": "SP-EB-2024",
+        "tags": ["Wireless", "Earbuds", "Noise Cancelling", "Portable"],
+        "features": [
+          "True Wireless",
+          "Active Noise Cancellation",
+          "24-hour Battery",
+          "Wireless Charging Case",
+          "Touch Controls",
+          "Voice Assistant"
+        ],
+        "specifications": {
+          "Battery Life": "8 hours (24 with case)",
+          "Charging": "Wireless & USB-C",
+          "Water Resistance": "IPX5",
+          "Connectivity": "Bluetooth 5.2"
+        },
+        "colors": [
+          { "name": "White", "value": "#FFFFFF" },
+          { "name": "Black", "value": "#000000" }
+        ],
+        "sizes": ["One Size"]
+      },
+      {
+        "id": 5,
+        "badge": { "type": "sale", "text": "SALE" },
+        "image": "/images/products/noise-cancelling-earbuds.jpg",
+        "images": [
+          "/images/products/earbuds-nc/nc-1.jpg",
+          "/images/products/earbuds-nc/nc-2.jpg",
+          "/images/products/earbuds-nc/nc-3.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Noise Cancelling Earbuds",
+        "description": "Active noise cancellation with premium sound quality.",
+        "fullDescription": "Block out the world with our advanced noise cancelling earbuds. Perfect for travel, work, or focused listening with exceptional sound quality.",
+        "brand": "AudioTech",
+        "rating": 4.4,
+        "reviewCount": 198,
+        "currentPrice": "₨ 5,999",
+        "originalPrice": "₨ 7,499",
+        "discount": "20%",
+        "inStock": true,
+        "stockCount": 28,
+        "sku": "AT-NC-2024",
+        "tags": ["Noise Cancelling", "Premium Sound", "Comfort Fit"],
+        "features": [
+          "Active Noise Cancellation",
+          "Premium Sound Quality",
+          "Comfortable Fit",
+          "Long Battery Life",
+          "Quick Charge"
+        ],
+        "specifications": {
+          "Noise Cancellation": "Active",
+          "Battery Life": "6 hours",
+          "Charging": "15 min = 2 hours",
+          "Weight": "5g per earbud"
+        },
+        "colors": [
+          { "name": "Black", "value": "#000000" },
+          { "name": "Silver", "value": "#C0C0C0" }
+        ],
+        "sizes": ["One Size"]
+      },
+      {
+        "id": 6,
+        "badge": { "type": "hot", "text": "HOT" },
+        "image": "/images/products/sports-earbuds.jpg",
+        "images": [
+          "/images/products/sports-earbuds/sports-1.jpg",
+          "/images/products/sports-earbuds/sports-2.jpg",
+          "/images/products/sports-earbuds/sports-3.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Sports Wireless Earbuds",
+        "description": "Sweat-proof design perfect for workouts and running.",
+        "fullDescription": "Designed for athletes and fitness enthusiasts. These sweat-proof wireless earbuds stay secure during intense workouts with powerful bass and clear audio.",
+        "brand": "FitSound",
+        "rating": 4.7,
+        "reviewCount": 156,
+        "currentPrice": "₨ 4,499",
+        "originalPrice": "₨ 5,999",
+        "discount": "25%",
+        "inStock": true,
+        "stockCount": 22,
+        "sku": "FS-SE-2024",
+        "tags": ["Sports", "Sweat-proof", "Secure Fit", "Workout"],
+        "features": [
+          "Sweat & Water Proof",
+          "Secure Ear Hooks",
+          "Powerful Bass",
+          "8-hour Battery",
+          "Quick Charge"
+        ],
+        "specifications": {
+          "Water Resistance": "IPX7",
+          "Battery Life": "8 hours",
+          "Charging Time": "1.5 hours",
+          "Weight": "8g per earbud"
+        },
+        "colors": [
+          { "name": "Black", "value": "#000000" },
+          { "name": "Blue", "value": "#0000FF" },
+          { "name": "Green", "value": "#008000" }
+        ],
+        "sizes": ["One Size"]
+      }
+    ],
+    "watches": [
+      {
+        "id": 7,
+        "badge": { "type": "new", "text": "NEW" },
+        "image": "/images/products/smart-watch-series.jpg",
+        "images": [
+          "/images/products/smart-watch/smart-1.jpg",
+          "/images/products/smart-watch/smart-2.jpg",
+          "/images/products/smart-watch/smart-3.jpg",
+          "/images/products/smart-watch/smart-4.jpg"
+        ],
+        "category": "Wearables",
+        "title": "Smart Watch Series 5",
+        "description": "Advanced smartwatch with health monitoring and notifications.",
+        "fullDescription": "The ultimate smartwatch for modern life. Track your health, stay connected, and enjoy premium features with our Series 5 smartwatch.",
+        "brand": "TechWatch",
+        "rating": 4.4,
+        "reviewCount": 198,
+        "currentPrice": "₨ 15,999",
+        "originalPrice": "₨ 19,999",
+        "discount": "20%",
+        "inStock": true,
+        "stockCount": 15,
+        "sku": "TW-SW-2024",
+        "tags": ["Smart Watch", "Health", "Notifications", "Premium"],
+        "features": [
+          "Health Monitoring",
+          "Smart Notifications",
+          "GPS Tracking",
+          "Water Resistant",
+          "Customizable Faces"
+        ],
+        "specifications": {
+          "Display": "1.4\" AMOLED",
+          "Battery": "3 days",
+          "Water Resistance": "5 ATM",
+          "Connectivity": "Bluetooth, WiFi"
+        },
+        "colors": [
+          { "name": "Black", "value": "#000000" },
+          { "name": "Silver", "value": "#C0C0C0" }
+        ],
+        "sizes": ["42mm", "46mm"]
+      },
+      {
+        "id": 8,
+        "badge": { "type": "sale", "text": "SALE" },
+        "image": "/images/products/leather-watch.jpg",
+        "images": [
+          "/images/products/leather-watch/leather-1.jpg",
+          "/images/products/leather-watch/leather-2.jpg",
+          "/images/products/leather-watch/leather-3.jpg"
+        ],
+        "category": "Fashion",
+        "title": "Designer Leather Watch",
+        "description": "Premium leather watch with elegant design and water resistance.",
+        "fullDescription": "Elevate your style with our premium designer leather watch. Crafted with genuine leather and featuring elegant design with water resistance for everyday wear.",
+        "brand": "StyleTime",
+        "rating": 4.7,
+        "reviewCount": 89,
+        "currentPrice": "₨ 12,499",
+        "originalPrice": "₨ 14,999",
+        "discount": "17%",
+        "inStock": true,
+        "stockCount": 12,
+        "sku": "ST-LW-2024",
+        "tags": ["Designer", "Leather", "Elegant", "Fashion"],
+        "features": [
+          "Genuine Leather Strap",
+          "Elegant Design",
+          "Water Resistant",
+          "Premium Build",
+          "Comfortable Fit"
+        ],
+        "specifications": {
+          "Material": "Stainless Steel & Leather",
+          "Water Resistance": "3 ATM",
+          "Movement": "Quartz",
+          "Case Size": "42mm"
+        },
+        "colors": [
+          { "name": "Brown Leather", "value": "#8B4513" },
+          { "name": "Black Leather", "value": "#000000" }
+        ],
+        "sizes": ["Standard"]
+      },
+      {
+        "id": 9,
+        "badge": { "type": "hot", "text": "HOT" },
+        "image": "/images/products/fitness-tracker.jpg",
+        "images": [
+          "/images/products/fitness-tracker/fitness-1.jpg",
+          "/images/products/fitness-tracker/fitness-2.jpg",
+          "/images/products/fitness-tracker/fitness-3.jpg"
+        ],
+        "category": "Wearables",
+        "title": "Fitness Tracker Watch",
+        "description": "Track steps, calories, and sleep with stylish design.",
+        "fullDescription": "Stay motivated and track your fitness journey with our stylish fitness tracker. Monitor steps, calories, sleep, and more with long battery life.",
+        "brand": "ActiveLife",
+        "rating": 4.2,
+        "reviewCount": 267,
+        "currentPrice": "₨ 3,999",
+        "originalPrice": "₨ 5,499",
+        "discount": "27%",
+        "inStock": true,
+        "stockCount": 38,
+        "sku": "AL-FT-2024",
+        "tags": ["Fitness", "Tracker", "Health", "Activity"],
+        "features": [
+          "Step Tracking",
+          "Calorie Counter",
+          "Sleep Monitoring",
+          "Heart Rate Monitor",
+          "7-day Battery"
+        ],
+        "specifications": {
+          "Battery Life": "7 days",
+          "Water Resistance": "IP68",
+          "Display": "Color Touchscreen",
+          "Connectivity": "Bluetooth"
+        },
+        "colors": [
+          { "name": "Black", "value": "#000000" },
+          { "name": "Pink", "value": "#FFC0CB" },
+          { "name": "Blue", "value": "#0000FF" }
+        ],
+        "sizes": ["Small", "Large"]
+      }
+    ],
+    "all": [
+      {
+        "id": 1,
+        "badge": { "type": "new", "text": "NEW" },
+        "image": "/images/products/headphones.jpg",
+        "images": [
+          "/images/products/headphones/headphones-1.jpg",
+          "/images/products/headphones/headphones-2.jpg",
+          "/images/products/headphones/headphones-3.jpg",
+          "/images/products/headphones/headphones-4.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Premium Wireless Headphones",
+        "description": "High-quality sound with noise cancellation and 30-hour battery life.",
+        "fullDescription": "Experience crystal-clear sound with our premium wireless headphones. Featuring advanced noise cancellation technology, 30-hour battery life, and superior comfort for extended listening sessions.",
+        "brand": "AudioMaster",
+        "rating": 4.5,
+        "reviewCount": 128,
+        "currentPrice": "₨ 12,999",
+        "originalPrice": "₨ 15,999",
+        "discount": "19%",
+        "inStock": true,
+        "stockCount": 25,
+        "sku": "AUD-HP-2024",
+        "tags": ["Wireless", "Noise Cancelling", "Bluetooth", "Premium"],
+        "features": [
+          "Active Noise Cancellation",
+          "30-hour Battery Life",
+          "Quick Charge",
+          "Multi-device Pairing"
+        ],
+        "specifications": {
+          "Connectivity": "Bluetooth 5.2",
+          "Battery Life": "30 hours",
+          "Weight": "265g"
+        },
+        "colors": [
+          { "name": "Matte Black", "value": "#2C2C2C" },
+          { "name": "Silver", "value": "#C0C0C0" }
+        ],
+        "sizes": ["Standard", "XL"]
+      },
+      {
+        "id": 2,
+        "badge": { "type": "sale", "text": "SALE" },
+        "image": "/images/products/smart-watch.jpg",
+        "images": [
+          "/images/products/smart-watch/watch-1.jpg",
+          "/images/products/smart-watch/watch-2.jpg",
+          "/images/products/smart-watch/watch-3.jpg"
+        ],
+        "category": "Wearables",
+        "title": "Smart Fitness Watch",
+        "description": "Track your health with heart rate monitor and GPS tracking.",
+        "fullDescription": "Stay on top of your fitness goals with our advanced smart fitness watch.",
+        "brand": "FitTech",
+        "rating": 4.0,
+        "reviewCount": 89,
+        "currentPrice": "₨ 8,499",
+        "originalPrice": "₨ 10,999",
+        "discount": "23%",
+        "inStock": true,
+        "stockCount": 18,
+        "sku": "FT-WT-2024",
+        "tags": ["Fitness", "Smart Watch", "Health"],
+        "features": [
+          "Heart Rate Monitor",
+          "GPS Tracking",
+          "Sleep Tracking"
+        ],
+        "specifications": {
+          "Display": "1.3\" AMOLED",
+          "Battery": "7 days"
+        },
+        "colors": [
+          { "name": "Midnight Black", "value": "#000000" },
+          { "name": "Rose Gold", "value": "#B76E79" }
+        ],
+        "sizes": ["Small", "Medium", "Large"]
+      },
+      {
+        "id": 3,
+        "badge": { "type": "hot", "text": "HOT" },
+        "image": "/images/products/bluetooth-speaker.jpg",
+        "images": [
+          "/images/products/speaker/speaker-1.jpg",
+          "/images/products/speaker/speaker-2.jpg",
+          "/images/products/speaker/speaker-3.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Bluetooth Speaker Pro",
+        "description": "360° surround sound with waterproof design and 20W output.",
+        "fullDescription": "Immerse yourself in rich, powerful sound with our Bluetooth Speaker Pro.",
+        "brand": "SoundMax",
+        "rating": 4.8,
+        "reviewCount": 256,
+        "currentPrice": "₨ 6,999",
+        "originalPrice": "₨ 8,499",
+        "discount": "18%",
+        "inStock": true,
+        "stockCount": 32,
+        "sku": "SM-SP-2024",
+        "tags": ["Bluetooth", "Waterproof", "Portable"],
+        "features": [
+          "360° Surround Sound",
+          "IP67 Waterproof",
+          "20W Output Power"
+        ],
+        "specifications": {
+          "Output Power": "20W",
+          "Battery Life": "12 hours"
+        },
+        "colors": [
+          { "name": "Red", "value": "#FF0000" },
+          { "name": "Blue", "value": "#0000FF" }
+        ],
+        "sizes": ["Standard"]
+      },
+      {
+        "id": 4,
+        "image": "/images/products/running-shoes.jpg",
+        "images": [
+          "/images/products/shoes/shoes-1.jpg",
+          "/images/products/shoes/shoes-2.jpg",
+          "/images/products/shoes/shoes-3.jpg",
+          "/images/products/shoes/shoes-4.jpg"
+        ],
+        "category": "Footwear",
+        "title": "Running Sports Shoes",
+        "description": "Comfortable running shoes with advanced cushioning technology.",
+        "fullDescription": "Achieve your personal best with our advanced running shoes featuring superior cushioning and support.",
+        "brand": "RunPro",
+        "rating": 4.3,
+        "reviewCount": 167,
+        "currentPrice": "₨ 4,999",
+        "originalPrice": "₨ 6,499",
+        "discount": "23%",
+        "inStock": true,
+        "stockCount": 40,
+        "sku": "RP-RS-2024",
+        "tags": ["Running", "Sports", "Comfort", "Athletic"],
+        "features": [
+          "Advanced Cushioning",
+          "Breathable Material",
+          "Durable Outsole",
+          "Lightweight Design"
+        ],
+        "specifications": {
+          "Material": "Mesh & Synthetic",
+          "Weight": "280g",
+          "Cushioning": "Advanced Foam"
+        },
+        "colors": [
+          { "name": "Black/Red", "value": "#000000" },
+          { "name": "Blue/White", "value": "#0000FF" },
+          { "name": "Gray/Orange", "value": "#808080" }
+        ],
+        "sizes": ["US 7", "US 8", "US 9", "US 10", "US 11"]
+      },
+      {
+        "id": 5,
+        "badge": { "type": "new", "text": "NEW" },
+        "image": "/images/products/wireless-earbuds.jpg",
+        "images": [
+          "/images/products/earbuds/earbuds-1.jpg",
+          "/images/products/earbuds/earbuds-2.jpg",
+          "/images/products/earbuds/earbuds-3.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Wireless Earbuds Pro",
+        "description": "True wireless earbuds with charging case and 24hr battery.",
+        "fullDescription": "Experience true wireless freedom with our Pro Earbuds.",
+        "brand": "SoundPro",
+        "rating": 4.6,
+        "reviewCount": 342,
+        "currentPrice": "₨ 7,999",
+        "originalPrice": "₨ 9,999",
+        "discount": "20%",
+        "inStock": true,
+        "stockCount": 45,
+        "sku": "SP-EB-2024",
+        "tags": ["Wireless", "Earbuds", "Noise Cancelling"],
+        "features": [
+          "True Wireless",
+          "Active Noise Cancellation",
+          "24-hour Battery"
+        ],
+        "specifications": {
+          "Battery Life": "8 hours (24 with case)",
+          "Water Resistance": "IPX5"
+        },
+        "colors": [
+          { "name": "White", "value": "#FFFFFF" },
+          { "name": "Black", "value": "#000000" }
+        ],
+        "sizes": ["One Size"]
+      },
+      {
+        "id": 6,
+        "badge": { "type": "sale", "text": "SALE" },
+        "image": "/images/products/smart-watch-series.jpg",
+        "images": [
+          "/images/products/smart-watch/smart-1.jpg",
+          "/images/products/smart-watch/smart-2.jpg",
+          "/images/products/smart-watch/smart-3.jpg"
+        ],
+        "category": "Electronics",
+        "title": "Smart Watch Series 5",
+        "description": "Advanced smartwatch with health monitoring and notifications.",
+        "fullDescription": "The ultimate smartwatch for modern life.",
+        "brand": "TechWatch",
+        "rating": 4.4,
+        "reviewCount": 198,
+        "currentPrice": "₨ 15,999",
+        "originalPrice": "₨ 19,999",
+        "discount": "20%",
+        "inStock": true,
+        "stockCount": 15,
+        "sku": "TW-SW-2024",
+        "tags": ["Smart Watch", "Health", "Notifications"],
+        "features": [
+          "Health Monitoring",
+          "Smart Notifications",
+          "GPS Tracking"
+        ],
+        "specifications": {
+          "Display": "1.4\" AMOLED",
+          "Battery": "3 days"
+        },
+        "colors": [
+          { "name": "Black", "value": "#000000" },
+          { "name": "Silver", "value": "#C0C0C0" }
+        ],
+        "sizes": ["42mm", "46mm"]
+      },
+      {
+        "id": 7,
+        "image": "/images/products/leather-watch.jpg",
+        "images": [
+          "/images/products/leather-watch/leather-1.jpg",
+          "/images/products/leather-watch/leather-2.jpg",
+          "/images/products/leather-watch/leather-3.jpg"
+        ],
+        "category": "Fashion",
+        "title": "Designer Leather Watch",
+        "description": "Premium leather watch with elegant design and water resistance.",
+        "fullDescription": "Elevate your style with our premium designer leather watch.",
+        "brand": "StyleTime",
+        "rating": 4.7,
+        "reviewCount": 89,
+        "currentPrice": "₨ 12,499",
+        "originalPrice": "₨ 14,999",
+        "discount": "17%",
+        "inStock": true,
+        "stockCount": 12,
+        "sku": "ST-LW-2024",
+        "tags": ["Designer", "Leather", "Elegant"],
+        "features": [
+          "Genuine Leather Strap",
+          "Elegant Design",
+          "Water Resistant"
+        ],
+        "specifications": {
+          "Material": "Stainless Steel & Leather",
+          "Water Resistance": "3 ATM"
+        },
+        "colors": [
+          { "name": "Brown Leather", "value": "#8B4513" },
+          { "name": "Black Leather", "value": "#000000" }
+        ],
+        "sizes": ["Standard"]
+      },
+      {
+        "id": 8,
+        "badge": { "type": "hot", "text": "HOT" },
+        "image": "/images/products/wireless-charger.jpg",
+        "images": [
+          "/images/products/charger/charger-1.jpg",
+          "/images/products/charger/charger-2.jpg",
+          "/images/products/charger/charger-3.jpg"
+        ],
+        "category": "Home",
+        "title": "Wireless Charging Pad",
+        "description": "Fast wireless charging compatible with all Qi-enabled devices.",
+        "fullDescription": "Charge your devices quickly and conveniently with our fast wireless charging pad.",
+        "brand": "ChargeMax",
+        "rating": 4.2,
+        "reviewCount": 156,
+        "currentPrice": "₨ 3,499",
+        "originalPrice": "₨ 4,999",
+        "discount": "30%",
+        "inStock": true,
+        "stockCount": 50,
+        "sku": "CM-WC-2024",
+        "tags": ["Wireless", "Charging", "Fast Charge", "Qi"],
+        "features": [
+          "Fast Wireless Charging",
+          "Qi-Compatible",
+          "LED Indicator",
+          "Non-slip Surface"
+        ],
+        "specifications": {
+          "Output": "15W",
+          "Compatibility": "Qi-enabled devices",
+          "Input": "USB-C"
+        },
+        "colors": [
+          { "name": "White", "value": "#FFFFFF" },
+          { "name": "Black", "value": "#000000" }
+        ],
+        "sizes": ["Standard"]
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": 1,
+      "icon": "fas fa-shipping-fast",
+      "title": "Free Delivery",
+      "description": "Free cash on delivery all over Pakistan"
+    },
+    {
+      "id": 2,
+      "icon": "fas fa-shield-alt",
+      "title": "Secure Payment",
+      "description": "100% secure payment processing"
+    },
+    {
+      "id": 3,
+      "icon": "fas fa-undo-alt",
+      "title": "Easy Returns",
+      "description": "30-day easy return policy"
+    },
+    {
+      "id": 4,
+      "icon": "fas fa-headset",
+      "title": "24/7 Support",
+      "description": "Round the clock customer support"
+    }
+  ],
+  "navigation": {
+    "mainLinks": [
+      { "href": "/", "text": "Home" },
+      { "href": "/products", "text": "Products" },
+      { "href": "/deals", "text": "Deals" },
+      { "href": "/about", "text": "About Us" },
+      { "href": "/contact", "text": "Contact Us" }
+    ],
+    "footerLinks": [
+      { "href": "/", "text": "Home" },
+      { "href": "/products", "text": "Shop" },
+      { "href": "/deals", "text": "Deals" },
+      { "href": "/new-arrivals", "text": "New Arrivals" },
+      { "href": "/best-sellers", "text": "Best Sellers" }
+    ]
+  }
+}
